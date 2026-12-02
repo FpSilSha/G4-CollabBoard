@@ -2,6 +2,8 @@
 
 Real-time collaborative whiteboard built with TypeScript. Multiple users can work simultaneously on shared canvases with instant synchronization, cursor presence, and an AI assistant that can create and manipulate objects on command.
 
+Built in one week (Feb 17–23, 2026) at Gauntlet AI. The hosted backend has since been shut down, so the full app now runs locally only (see [Getting Started](#getting-started)).
+
 ---
 
 ## Tech Stack
@@ -101,8 +103,8 @@ Real-time collaborative whiteboard built with TypeScript. Multiple users can wor
 
 ```bash
 # Clone and install
-git clone https://github.com/your-org/G4CollabBoard.git
-cd G4CollabBoard
+git clone https://github.com/FpSilSha/G4-CollabBoard.git
+cd G4-CollabBoard
 npm install
 
 # Start local databases
