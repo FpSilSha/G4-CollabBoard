@@ -2,7 +2,7 @@
 
 Real-time collaborative whiteboard built with TypeScript. Multiple users can work simultaneously on shared canvases with instant synchronization, cursor presence, and an AI assistant that can create and manipulate objects on command.
 
-Built in one week (Feb 17–23, 2026) at Gauntlet AI. The hosted backend has since been shut down, so the full app now runs locally only (see [Getting Started](#getting-started)).
+Built in one week (Feb 17–23, 2026) at Gauntlet AI. The hosted deployment has since been shut down, so the app now runs locally only (see [Getting Started](#getting-started)).
 
 ---
 
@@ -260,6 +260,8 @@ Canvas hooks (`useCanvas`, `useCanvasSync`, `useObjectCreation`) require a real 
 
 ## Deployment
 
+The hosted deployment has been shut down. This is how it ran:
+
 | Component | Platform | Trigger |
 |-----------|----------|---------|
 | Frontend | Vercel | Push to `main` |
@@ -267,7 +269,7 @@ Canvas hooks (`useCanvas`, `useCanvasSync`, `useObjectCreation`) require a real 
 | Database | Railway PostgreSQL | Managed |
 | Redis | Upstash | Managed |
 
-Both platforms auto-deploy on merge to `main`. Environment variables are configured in each platform's dashboard.
+Both platforms auto-deployed on merge to `main`. Environment variables were configured in each platform's dashboard.
 
 ---
 
